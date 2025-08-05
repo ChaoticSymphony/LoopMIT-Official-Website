@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import { resolve } from 'path';
 
 export default defineConfig({
-  base: '/LoopMIT_Website_latest/', // 👈 ADD THIS LINE
+  base: '/', // ✅ Correct base for custom domain
   plugins: [react()],
   server: {
     port: 3000,
@@ -25,3 +25,4 @@ export default defineConfig({
     }
   }
 });
+
